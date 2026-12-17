@@ -1,0 +1,283 @@
+{
+ "_provenance": "Parsed verbatim from the epoch logs stored in the outputs of your Colab notebook (Untitled3.ipynb, cells 17 and 22). Values are rounded to 4 decimals exactly as Keras printed them. Nothing is simulated.",
+ "original": {
+  "epochs": 12,
+  "history": [
+   {
+    "accuracy": 0.8132,
+    "loss": 0.3954,
+    "precision": 0.6855,
+    "recall": 0.5466,
+    "val_accuracy": 0.7907,
+    "val_loss": 0.4402,
+    "val_precision": 0.6175,
+    "val_recall": 0.5536
+   },
+   {
+    "accuracy": 0.8081,
+    "loss": 0.4008,
+    "precision": 0.6695,
+    "recall": 0.5466,
+    "val_accuracy": 0.7888,
+    "val_loss": 0.4389,
+    "val_precision": 0.6118,
+    "val_recall": 0.5571
+   },
+   {
+    "accuracy": 0.8183,
+    "loss": 0.3975,
+    "precision": 0.6932,
+    "recall": 0.565,
+    "val_accuracy": 0.7879,
+    "val_loss": 0.4406,
+    "val_precision": 0.6007,
+    "val_recall": 0.5964
+   },
+   {
+    "accuracy": 0.8138,
+    "loss": 0.3959,
+    "precision": 0.685,
+    "recall": 0.552,
+    "val_accuracy": 0.786,
+    "val_loss": 0.4415,
+    "val_precision": 0.6038,
+    "val_recall": 0.5607
+   },
+   {
+    "accuracy": 0.8144,
+    "loss": 0.3909,
+    "precision": 0.6888,
+    "recall": 0.5482,
+    "val_accuracy": 0.7888,
+    "val_loss": 0.4396,
+    "val_precision": 0.6075,
+    "val_recall": 0.575
+   },
+   {
+    "accuracy": 0.8105,
+    "loss": 0.3967,
+    "precision": 0.6722,
+    "recall": 0.5581,
+    "val_accuracy": 0.7926,
+    "val_loss": 0.4415,
+    "val_precision": 0.6245,
+    "val_recall": 0.5464
+   },
+   {
+    "accuracy": 0.815,
+    "loss": 0.3986,
+    "precision": 0.6934,
+    "recall": 0.5428,
+    "val_accuracy": 0.7869,
+    "val_loss": 0.4428,
+    "val_precision": 0.6038,
+    "val_recall": 0.5714
+   },
+   {
+    "accuracy": 0.8138,
+    "loss": 0.3965,
+    "precision": 0.6816,
+    "recall": 0.5596,
+    "val_accuracy": 0.7973,
+    "val_loss": 0.4467,
+    "val_precision": 0.6398,
+    "val_recall": 0.5393
+   },
+   {
+    "accuracy": 0.8199,
+    "loss": 0.3924,
+    "precision": 0.7092,
+    "recall": 0.5443,
+    "val_accuracy": 0.7841,
+    "val_loss": 0.4516,
+    "val_precision": 0.5949,
+    "val_recall": 0.5821
+   },
+   {
+    "accuracy": 0.8097,
+    "loss": 0.3987,
+    "precision": 0.6739,
+    "recall": 0.5482,
+    "val_accuracy": 0.7898,
+    "val_loss": 0.4438,
+    "val_precision": 0.6082,
+    "val_recall": 0.5821
+   },
+   {
+    "accuracy": 0.8122,
+    "loss": 0.3912,
+    "precision": 0.6759,
+    "recall": 0.5612,
+    "val_accuracy": 0.7917,
+    "val_loss": 0.4426,
+    "val_precision": 0.6154,
+    "val_recall": 0.5714
+   },
+   {
+    "accuracy": 0.8136,
+    "loss": 0.3882,
+    "precision": 0.6868,
+    "recall": 0.5466,
+    "val_accuracy": 0.7917,
+    "val_loss": 0.4463,
+    "val_precision": 0.622,
+    "val_recall": 0.5464
+   }
+  ]
+ },
+ "improved": {
+  "epochs": 15,
+  "history": [
+   {
+    "accuracy": 0.6379,
+    "loss": 0.6001,
+    "precision": 0.4072,
+    "recall": 0.8005,
+    "val_accuracy": 0.7225,
+    "val_loss": 0.5479,
+    "val_precision": 0.486,
+    "val_recall": 0.8036
+   },
+   {
+    "accuracy": 0.7323,
+    "loss": 0.5217,
+    "precision": 0.4971,
+    "recall": 0.7798,
+    "val_accuracy": 0.7169,
+    "val_loss": 0.5312,
+    "val_precision": 0.4802,
+    "val_recall": 0.8214
+   },
+   {
+    "accuracy": 0.7314,
+    "loss": 0.516,
+    "precision": 0.4962,
+    "recall": 0.789,
+    "val_accuracy": 0.7282,
+    "val_loss": 0.5054,
+    "val_precision": 0.4922,
+    "val_recall": 0.7893
+   },
+   {
+    "accuracy": 0.7385,
+    "loss": 0.5116,
+    "precision": 0.5046,
+    "recall": 0.7913,
+    "val_accuracy": 0.7377,
+    "val_loss": 0.4979,
+    "val_precision": 0.5034,
+    "val_recall": 0.7964
+   },
+   {
+    "accuracy": 0.7467,
+    "loss": 0.5042,
+    "precision": 0.5144,
+    "recall": 0.8043,
+    "val_accuracy": 0.7415,
+    "val_loss": 0.487,
+    "val_precision": 0.5081,
+    "val_recall": 0.7821
+   },
+   {
+    "accuracy": 0.7383,
+    "loss": 0.502,
+    "precision": 0.5044,
+    "recall": 0.7898,
+    "val_accuracy": 0.732,
+    "val_loss": 0.5046,
+    "val_precision": 0.4967,
+    "val_recall": 0.7964
+   },
+   {
+    "accuracy": 0.742,
+    "loss": 0.501,
+    "precision": 0.5087,
+    "recall": 0.8058,
+    "val_accuracy": 0.7358,
+    "val_loss": 0.5137,
+    "val_precision": 0.5011,
+    "val_recall": 0.8143
+   },
+   {
+    "accuracy": 0.746,
+    "loss": 0.4983,
+    "precision": 0.514,
+    "recall": 0.7859,
+    "val_accuracy": 0.7443,
+    "val_loss": 0.4964,
+    "val_precision": 0.5114,
+    "val_recall": 0.8036
+   },
+   {
+    "accuracy": 0.7556,
+    "loss": 0.4918,
+    "precision": 0.5261,
+    "recall": 0.7943,
+    "val_accuracy": 0.7377,
+    "val_loss": 0.512,
+    "val_precision": 0.5033,
+    "val_recall": 0.8071
+   },
+   {
+    "accuracy": 0.7434,
+    "loss": 0.4934,
+    "precision": 0.5107,
+    "recall": 0.7875,
+    "val_accuracy": 0.7367,
+    "val_loss": 0.503,
+    "val_precision": 0.5022,
+    "val_recall": 0.8036
+   },
+   {
+    "accuracy": 0.7533,
+    "loss": 0.4916,
+    "precision": 0.5235,
+    "recall": 0.7829,
+    "val_accuracy": 0.7358,
+    "val_loss": 0.5178,
+    "val_precision": 0.5011,
+    "val_recall": 0.8179
+   },
+   {
+    "accuracy": 0.7469,
+    "loss": 0.4853,
+    "precision": 0.5147,
+    "recall": 0.802,
+    "val_accuracy": 0.7538,
+    "val_loss": 0.4878,
+    "val_precision": 0.5235,
+    "val_recall": 0.7964
+   },
+   {
+    "accuracy": 0.7489,
+    "loss": 0.4847,
+    "precision": 0.517,
+    "recall": 0.8142,
+    "val_accuracy": 0.7491,
+    "val_loss": 0.5003,
+    "val_precision": 0.5172,
+    "val_recall": 0.8036
+   },
+   {
+    "accuracy": 0.7503,
+    "loss": 0.4845,
+    "precision": 0.5193,
+    "recall": 0.7905,
+    "val_accuracy": 0.7386,
+    "val_loss": 0.5078,
+    "val_precision": 0.5044,
+    "val_recall": 0.8179
+   },
+   {
+    "accuracy": 0.7606,
+    "loss": 0.4806,
+    "precision": 0.5328,
+    "recall": 0.7959,
+    "val_accuracy": 0.7225,
+    "val_loss": 0.5286,
+    "val_precision": 0.4864,
+    "val_recall": 0.8286
+   }
+  ]
+ }
+}

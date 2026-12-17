@@ -1,0 +1,14 @@
+# Tested together on Python 3.13 (TensorFlow 2.20 supports Python 3.9 - 3.13).
+# scikit-learn MUST stay at 1.6.1: preprocessor.pkl was pickled with it and newer
+# versions fail with "AttributeError: _RemainderColsList".
+tensorflow==2.20.0
+keras==3.16.0
+scikit-learn==1.6.1
+numpy>=2.0,<2.4
+pandas==2.2.3
+joblib==1.6.0
+# The pickle contains one dill reference (dill._dill._load_type for `slice`).
+dill==0.4.0
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
+pydantic>=2.7,<3

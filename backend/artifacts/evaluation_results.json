@@ -1,0 +1,41 @@
+{
+ "_provenance": "Test-set results copied from the notebook outputs (cells 19 and 23): 1,057 held-out test records, threshold 0.5.",
+ "test_records": 1057,
+ "threshold": 0.5,
+ "original": {
+  "name": "Original DNN",
+  "accuracy": 0.7975402081362346,
+  "precision": 0.6515837104072398,
+  "recall": 0.5124555160142349,
+  "f1": 0.5737051792828686,
+  "confusion_matrix": [
+   [
+    699,
+    77
+   ],
+   [
+    137,
+    144
+   ]
+  ],
+  "class_weights": false
+ },
+ "improved": {
+  "name": "Improved DNN (class-weighted)",
+  "accuracy": 0.759697256385998,
+  "precision": 0.5341772151898734,
+  "recall": 0.7508896797153025,
+  "f1": 0.6242603550295858,
+  "confusion_matrix": [
+   [
+    592,
+    184
+   ],
+   [
+    70,
+    211
+   ]
+  ],
+  "class_weights": true
+ }
+}
